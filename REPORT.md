@@ -47,4 +47,16 @@ The free ElevenLabs and BioRender plans do not allow monetised use.
 
 ## Next step
 
-Make the first video: confirm the script, generate the voiceover, animate it, add captions, then review before posting.
+The first video, on Okazaki fragments, is being made in [`video/`](video/).
+
+- **Done:** the animation, captions and the voice for the first line.
+- **To do:** the voice for the other lines, matching the scene timing to it, and a textbook check of the finished video.
+
+The voice is made with ElevenLabs (elevenlabs.io) on the free plan, so this version is for practice only, not monetised use.
+
+To render it, run these inside `video/`:
+
+```bash
+npm install
+npm run render
+```
