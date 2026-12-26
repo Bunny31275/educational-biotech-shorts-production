@@ -42,9 +42,13 @@ export const SCENES: Scene[] = BEATS.map((beat) => {
     if (got !== clean(beat.text)) {
       throw new Error(`Voice words do not match the script in beat "${beat.id}": ${got}`);
     }
-    const trimStart = Math.max(0, taken[0].start - 0.05);
+    // Keep a little air around the lines without catching the neighbouring words.
+    const before = offset > 0 ? clip.words[offset - 1].end : 0;
+    const after = clip.words[offset + count]?.start ?? Infinity;
+    const trimStart = Math.max(before, taken[0].start - 0.05);
+    const trimEnd = Math.min(after, taken[count - 1].end + 0.2);
     words = taken.map((x) => ({text: x.text, start: x.start - trimStart, end: x.end - trimStart}));
-    audio = {file: clip.file, trimStart, seconds: words[words.length - 1].end + 0.2};
+    audio = {file: clip.file, trimStart, seconds: trimEnd - trimStart};
   }
 
   const spoken = words[words.length - 1].end;

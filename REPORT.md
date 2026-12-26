@@ -49,8 +49,8 @@ The free ElevenLabs and BioRender plans do not allow monetised use.
 
 The first video, on Okazaki fragments, is being made in [`video/`](video/).
 
-- **Done:** the animation, captions and the voice for the first line.
-- **To do:** the voice for the other lines, matching the scene timing to it, and a textbook check of the finished video.
+- **Done:** a 60-second draft with animation, voice and captions.
+- **To do:** review the draft and check it against a textbook before posting.
 
 The voice is made with ElevenLabs (elevenlabs.io) on the free plan, so this version is for practice only, not monetised use.
 
