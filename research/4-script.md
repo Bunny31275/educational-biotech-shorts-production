@@ -50,7 +50,7 @@ Organism: ***E. coli* (bacteria)**. Keep that label on screen.
 | 0-3.5 | Why is one DNA strand copied in pieces? | Smooth line versus dashes. |
 | 3.5-10 | DNA polymerase builds only five prime to three prime, but the strands run opposite ways. | Setup labels; helicase on bottom strand. |
 | 10-14 | Which strand struggles? Guess! | Fork arrow pointing right; 2 s countdown. |
-| 14-25.5 | Top is continuous: the leading strand. Bottom is made in Okazaki fragments, each started by an RNA primer. Primers are replaced, then ligase joins them. | Top grows right. Bottom fragments grow left, newest nearest fork. Red turns blue, leftward; breaks close. |
+| 14-25.5 | Top is continuous: the leading strand. Bottom is made in Okazaki fragments, each started by an RNA primer. Primers are replaced, then ligase joins the pieces. | Top grows right. Bottom fragments grow left, newest nearest fork. Red turns blue, leftward; breaks close. |
 | 25.5-30 | In E. coli, which enzyme replaces the primers? | "Pol ___ ?" |
 
 ## 3. Pause-and-guess and end question
